@@ -22,7 +22,7 @@ RAM: 8MB
 GPU: VGA
 Storage: 16MB HDD
 
-Yes I know you came from my youtube video: (https://www.youtube.com/watch?v=MfdTPVtqzrw)[https://www.youtube.com/watch?v=MfdTPVtqzrw]
+Yes I know you came from my youtube video: [https://www.youtube.com/watch?v=MfdTPVtqzrw](https://www.youtube.com/watch?v=MfdTPVtqzrw)
 
 but seriously, thank you for using Spark 1.0! wait no body used it sadly :(
 anyways, seriously, I spent a year working on this, but I will promise you 3 things in Spark 2.0:
