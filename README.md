@@ -26,7 +26,7 @@ Yes I know you came from my youtube video: [https://www.youtube.com/watch?v=MfdT
 
 but seriously, thank you for using Spark 1.0! wait no body used it sadly :(
 anyways, seriously, I spent a year working on this, but I will promise you 3 things in Spark 2.0:
-16 bit colors 640 x 480, aka graphical interface
+16 (NOT BITS OH MY GOD SORRY) colors 640 x 480, aka graphical interface
 SB16 support
 app loading (.SEA)
 
